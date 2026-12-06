@@ -117,6 +117,15 @@
     "fuente": "Periódico Oficial del Estado de Puebla"
   },
   {
+    "sigla": "RTMT",
+    "slug": "Reglamento-Transito-Tehuacan",
+    "ruta": "municipal/tehuacan/Reglamento-Transito-Tehuacan.md",
+    "titulo": "Reglamento de Tránsito para el Municipio de Tehuacán, Puebla",
+    "ultima_reforma": "2011-02-11",
+    "vigencia": "por verificar",
+    "fuente": "Orden Jurídico Poblano"
+  },
+  {
     "sigla": "LIMT2025",
     "slug": "Ley-Ingresos-Tehuacan-2025",
     "ruta": "municipal/tehuacan/Ley-Ingresos-Tehuacan-2025.md",
