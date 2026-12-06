@@ -12,6 +12,7 @@ Este repositorio no es una fuente oficial. Cada archivo indica la fecha de la ú
 - `desactualizada`: se sabe que existen reformas posteriores que el texto no incluye. No debe citarse como texto vigente.
 - `por verificar`: no se ha confirmado que no existan reformas posteriores.
 - `abrogada`: el ordenamiento fue sustituido por otro; sólo sirve para actos celebrados durante su vigencia.
+- `proyecto`: iniciativa o dictamen en proceso legislativo; no es derecho vigente.
 - `no vigente`: el ordenamiento ya no rige (por ejemplo, una ley de ingresos de un ejercicio fiscal concluido).
 
 Antes de fundar un escrito en un artículo, verifique su redacción y vigencia contra el Periódico Oficial del Estado de Puebla.
@@ -23,6 +24,7 @@ Antes de fundar un escrito en un artículo, verifique su redacción y vigencia c
 | `leyes/` | Constitución, códigos y leyes del Estado de Puebla |
 | `municipal/tehuacan/` | Ley de Ingresos, reglamentos y manuales del Municipio de Tehuacán |
 | `acuerdos/` | Acuerdos y actos publicados en el Periódico Oficial del Estado |
+| `proceso-legislativo/` | Dictámenes e iniciativas en trámite, para seguimiento |
 | `universitaria/buap/` | Estatuto y reglamentos de la Benemérita Universidad Autónoma de Puebla |
 
 `catalog.json` contiene una entrada por archivo con su sigla, ruta, título, fecha de última reforma, vigencia y fuente.

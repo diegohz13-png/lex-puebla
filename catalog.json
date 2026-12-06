@@ -1,5 +1,32 @@
 [
   {
+    "sigla": "LNPEP",
+    "slug": "Ley-Notariado-para-el-Estado-de-Puebla",
+    "ruta": "leyes/Ley-Notariado-para-el-Estado-de-Puebla.md",
+    "titulo": "Ley del Notariado para el Estado de Puebla",
+    "ultima_reforma": "2024-08-05",
+    "vigencia": "actualizada",
+    "fuente": "Orden Jurídico Poblano"
+  },
+  {
+    "sigla": "LAEP",
+    "slug": "Ley-Agua-Puebla",
+    "ruta": "leyes/Ley-Agua-Puebla.md",
+    "titulo": "Ley del Agua para el Estado de Puebla",
+    "ultima_reforma": "2023-12-23",
+    "vigencia": "actualizada",
+    "fuente": "Orden Jurídico Poblano"
+  },
+  {
+    "sigla": "LOPJEP-2017",
+    "slug": "Ley-Organica-Poder-Judicial-Puebla-2017-abrogada",
+    "ruta": "leyes/Ley-Organica-Poder-Judicial-Puebla-2017-abrogada.md",
+    "titulo": "Ley Orgánica del Poder Judicial del Estado de Puebla (2017, abrogada)",
+    "ultima_reforma": "2021-11-08",
+    "vigencia": "abrogada",
+    "fuente": "Compilación informativa"
+  },
+  {
     "sigla": "CPELSP",
     "slug": "Constitucion-Politica-Puebla",
     "ruta": "leyes/Constitucion-Politica-Puebla.md",
@@ -81,15 +108,6 @@
     "fuente": "Orden Jurídico Poblano"
   },
   {
-    "sigla": "LAEP",
-    "slug": "Ley-Agua-Puebla",
-    "ruta": "leyes/Ley-Agua-Puebla.md",
-    "titulo": "Ley del Agua para el Estado de Puebla",
-    "ultima_reforma": "2021-01-28",
-    "vigencia": "desactualizada",
-    "fuente": "Congreso del Estado de Puebla"
-  },
-  {
     "sigla": "LBUAP",
     "slug": "Ley-BUAP",
     "ruta": "leyes/Ley-BUAP.md",
@@ -169,5 +187,14 @@
     "ultima_reforma": "",
     "vigencia": "por verificar",
     "fuente": "Gaceta Universidad BUAP"
+  },
+  {
+    "sigla": "DICT-CNPCF-2026",
+    "slug": "Dictamen-CNPCF-Transitorios-2030",
+    "ruta": "proceso-legislativo/Dictamen-CNPCF-Transitorios-2030.md",
+    "titulo": "Dictamen de la Comisión de Justicia de la Cámara de Diputados con proyecto de decreto por el que se reforman y adicionan diversas disposiciones transitorias del Decreto por el que se expide el Código Nacional de Procedimientos Civiles y Familiares",
+    "ultima_reforma": "2026-10-20",
+    "vigencia": "proyecto",
+    "fuente": "Gaceta Parlamentaria de la Cámara de Diputados"
   }
 ]
